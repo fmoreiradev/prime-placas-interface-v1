@@ -97,10 +97,6 @@ section{
 
 .home-container img{
     width: 45%;
-    /* background: url("./img/img-principal.jpeg") no-repeat;
-    background-position: center;
-    background-size: cover;
-    filter: brightness(70%); */
 }
 
 .home-container section{
@@ -111,7 +107,7 @@ section{
 }
 
 .content{
-    max-width: 60rem;
+    width: 100%;
     background-color: #fff;
     opacity: 0.9;
     border-radius: 5px;
@@ -119,11 +115,10 @@ section{
 }
 
 .content h3{
-    color: var(--black);
+    color: black;
     font-size: 6rem;
     font-weight: 700;
     position: relative;
-    z-index: 10;
 }
 
 .content p{
@@ -143,7 +138,7 @@ section{
 }
 
 .title span{
-    color:#fff;
+    color:var(--main-color);
     text-transform: uppercase;
 }
 
@@ -151,8 +146,9 @@ section{
 
     display: flex;
     align-items:center;
+    padding: 1rem;
     background-color: var(--black);
-    gap:1.5rem;
+    
 }
 
 .about .row .content{
@@ -161,21 +157,25 @@ section{
 
 .about .row .content h3{
     font-size: 3rem;
-    color:#fff;
+    color:var(--main-color);
+    text-align: center;
 }
 
 .about .row .content p{
     font-size: 1.6rem;
-    color:#fff;
+    color:var(--main-color);
     padding: 1rem 0;
     line-height: 1.8;
+    text-transform: none;
 }
 
 .box-container{
     display:grid;
     grid-template-columns: repeat(auto-fit,minmax(30rem,1fr));
     gap:1.5rem;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
 }
+
 
 .menu .box-container .box{
    /* display: flex;
@@ -186,18 +186,22 @@ section{
    text-align: center;
    border: var(--border);
    padding: 5rem;
-   cursor: pointer;
 }
 
-
-
 .menu .box-container .box img{
-    height: 10rem;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 100%;
+    border: 2px solid var(--main-color);
+}
+
+.menu .box-container .box p {
+font-size: 1.5rem;
 
 }
 
 .menu .box-container .box h3{
-    color:#fff;
+    color:var(--main-color);
     font-size: 2rem;
     padding: 1rem 0;
     
@@ -216,14 +220,6 @@ section{
     font-weight: lighter;
 }
 
-.menu .box-container .box:hover{
-    background-color:#fff;
-
-}
-/* altera para todo os conteúdos que estão dentro do box */
-.menu .box-container .box:hover>*{
-    color: var(--black);
-}
 /* ************************************************************* */
 
 .review .box-container .box{
