@@ -37,7 +37,7 @@ section{
     right: 0;
     z-index: 99;
     border-bottom: 0.1em var(--main-color-header) solid;
-    background-color: var(--main-color)
+    background-color: #222222
 }
 
 .header section{
@@ -48,8 +48,6 @@ section{
     padding-bottom: 1.5rem;
 }
 
-
-
 .header section .logo img{
     width: 150px;
 }
@@ -57,7 +55,7 @@ section{
 .navBar a{
     margin: 0 1rem;
     font-size: 1.8rem;
-    color: var(--black);
+    color: #d3ad7f;
 }
 
 .navBar a:hover{
@@ -95,11 +93,19 @@ section{
 }
 
 .home-container{
-   border-bottom: 0.1em var(--main-color-header) solid; 
+   border-bottom: 0.1em var(--main-color-header) solid;
+    background: url("./img/img-fundo.jpg") no-repeat;
+    background-position: center;
+    background-size: cover;
 }
 
 .home-container img{
     width: 45%;
+    background: transparent;
+}
+
+.home-container section{
+    margin-top: 40px;
 }
 
 .home-container section{
@@ -111,7 +117,7 @@ section{
 
 .content{
     width: 100%;
-    background-color: #fff;
+    background-color: transparent;
     opacity: 0.9;
     border-radius: 5px;
     padding: 10px;
@@ -125,9 +131,9 @@ section{
 }
 
 .content p{
-    color: var(--black);
+    color: #222222;
     font-size: 2rem;
-    font-weight: 300;
+    font-weight: 500;
     line-height: 1.8;
     padding: 1rem 0;   
 }
@@ -145,17 +151,35 @@ section{
     text-transform: uppercase;
 }
 
+.about-container{
+    background-color: #222222;
+}
+
 .about .row{
 
     display: flex;
     align-items:center;
+    justify-content: space-around;
     padding: 1rem;
     background-color: var(--black);
+    border-radius: 5px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
     
+}
+
+.about .row img {
+    width: 400px;
+    border-radius: 5px;
+    
+}
+
+.about .row .row-img img{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 
 .about .row .content{
     padding: 2rem;
+    width: 500px;
 }
 
 .about .row .content h3{
