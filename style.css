@@ -36,7 +36,7 @@ section{
     left: 0;
     right: 0;
     z-index: 99;
-    border-bottom: 0.1em var(--main-color) solid;
+    border-bottom: 0.1em var(--main-color-header) solid;
     background-color: var(--main-color)
 }
 
@@ -95,7 +95,7 @@ section{
 }
 
 .home-container{
-   border-bottom: 0.1em var(--main-color) solid; 
+   border-bottom: 0.1em var(--main-color-header) solid; 
 }
 
 .home-container img{
