@@ -1,10 +1,11 @@
 :root{
-    --main-color:#585655;
+    --main-color:#cecbc9;
     --black:#13131a;
     --bg:#fff;
     --border:0.3rem solid rgba(255,255,2555,0.3);
     font-size: 10px;
     --white:#fff;
+    --main-color-header: #DAA520
 }
 
 *{
@@ -36,7 +37,7 @@ section{
     right: 0;
     z-index: 99;
     border-bottom: 0.1em var(--main-color) solid;
-    background-color: var(--bg)
+    background-color: var(--main-color)
 }
 
 .header section{
@@ -47,8 +48,10 @@ section{
     padding-bottom: 1.5rem;
 }
 
+
+
 .header section .logo img{
-    width: 100px;
+    width: 150px;
 }
 
 .navBar a{
@@ -58,8 +61,8 @@ section{
 }
 
 .navBar a:hover{
-    color: var(--main-color);
-    border-bottom: 0.1rem solid var(--main-color);
+    color: var(--main-color-header);
+    border-bottom: 0.1rem solid var(--main-color-header);
     padding-bottom:0.5rem;
     font-size: 2rem;
 }
@@ -131,14 +134,14 @@ section{
 
 .title{
     font-size: 4rem;
-    color: var(--main-color);
+    color: var(--main-color-header);
     text-align: center;
     text-transform: uppercase;
     margin-bottom: 4rem;
 }
 
 .title span{
-    color:var(--main-color);
+    color:var(--main-color-header);
     text-transform: uppercase;
 }
 
@@ -157,7 +160,7 @@ section{
 
 .about .row .content h3{
     font-size: 3rem;
-    color:var(--main-color);
+    color:var(--main-color-header);
     text-align: center;
 }
 
@@ -201,7 +204,7 @@ font-size: 1.5rem;
 }
 
 .menu .box-container .box h3{
-    color:var(--main-color);
+    color:var(--main-color-header);
     font-size: 2rem;
     padding: 1rem 0;
     
