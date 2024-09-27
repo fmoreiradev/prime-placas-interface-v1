@@ -48,6 +48,21 @@ section {
     padding-bottom: 1.5rem;
 }
 
+.header .share {
+    padding: 1rem 0;
+}
+
+.header .share img {
+    margin: 0.3rem;
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 1rem;
+}
+
+.header .share img:hover {
+    background-color: var(--main-color-header);
+}
+
 .header section .logo img {
     width: 150px;
 }
@@ -185,7 +200,6 @@ section {
 .about .row .content h3 {
     font-size: 3rem;
     color: var(--main-color-header);
-    text-align: center;
 }
 
 .about .row .content p {
@@ -213,6 +227,7 @@ section {
 
     text-align: center;
     border: var(--border);
+    border-radius: 8px;
     padding: 5rem;
     cursor: pointer;
     height: max-content;
@@ -265,43 +280,39 @@ section {
     font-weight: lighter;
 }
 
-/* ************************************************************* */
-
-.review .box-container .box {
-    border: var(--border);
-    text-align: center;
-    padding: 3rem 2rem;
+#impacto{
+width: 300px;
 }
 
-.review .box-container .box p {
-    font-size: 1.5rem;
-    color: #fff;
-    padding: 2rem 0;
-    line-height: 1.8;
-    font-weight: lighter;
+.contato-whats{
+    position: fixed;
+    right: 20px;
+    bottom: 35px;
 }
 
-.review .box-container .box .user {
-    height: 8rem;
-    width: 8rem;
-    border-radius: 50%;
-
+.contato-whats:hover {
+    transition: 600ms ease;
+    transform: scale(1.2)
 }
 
-.review .box-container .box h3 {
-    color: #fff;
-    font-size: 2rem;
-    padding: 1rem 0;
+.contato-whats > a > img{
+    width: 70px;
 }
+
 
 .address {
     display: flex;
     align-items: center;
     flex-direction: column;
 }
+footer{
+    width: 100%;
+    background-color: #222222;
 
+}
 .footer {
     text-align: center;
+    background-color: #222222;
 }
 
 .footer .share {
@@ -316,5 +327,5 @@ section {
 }
 
 .footer .share img:hover {
-    background-color: var(--main-color);
+    background-color: var(--main-color-header);
 }
